@@ -1,4 +1,4 @@
-package Corporate;
+package EmployeeManagementSystem;
 
 public class Employee {
     private String employeeName;
@@ -9,21 +9,24 @@ public class Employee {
         this.employeeName = employeeName;
         this.employeeId = employeeId;
         this.basicSalary = basicSalary;
-    }
-    public double calculateBonus(){
 
 
-        return basicSalary /10;
-
-    }
-    public double calculateTotalSalary(){
-        return basicSalary + calculateBonus();
     }
     public void displayDetails(){
-        System.out.println("Employee Name : " + employeeName);
+        System.out.println("Employee Name :" + employeeName);
         System.out.println("Employee ID : " + employeeId);
-        System.out.println("Basic Salary :" + basicSalary);
-        System.out.println("Bonus : " + calculateBonus() );
-        System.out.println("Total Salary : " + calculateTotalSalary());
+        System.out.println("Salary :" + basicSalary);
+    }
+
+    public double getBasicSalary() {
+        return basicSalary;
+    }
+
+    public String getEmployeeName() {
+        return employeeName;
+    }
+
+    public int getEmployeeId() {
+        return employeeId;
     }
 }
