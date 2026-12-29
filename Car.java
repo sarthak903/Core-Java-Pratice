@@ -1,43 +1,12 @@
-package gettersetter;
+package Polymorphism;
 
-public class Car {
-    private String color;//public
-    private String model;//public
-    private  double fuelevel;
-    private long costOfPurchase; // default
-
-    public double getFuelevel() {
-        return fuelevel;
+public class Car implements Vehicle{
+    public int noOFDoors(){
+        return 5;
     }
 
-    public void setFuelevel(double fuelevel) {
-        this.fuelevel = fuelevel;
+    @Override
+    public void start() {
+        System.out.println("Car is starting..");
     }
-
-    public Car(String color, long costOfPurchase, double fuelevel, String model) {
-        this.color = color;
-        this.costOfPurchase = costOfPurchase;
-        this.fuelevel = fuelevel;
-        this.model = model;
-
-
-
-    }
-
-    public String getColor(){
-        return color;
-    }
-
-   public void setColor(String color){
-        if(color.equals("Yellow")){
-            System.out.println("Pagal hai kya");
-        }else{
-
-        }
-        this.color=color;
-    }
-    public String getModel(){
-        return model;
-    }
-
 }
