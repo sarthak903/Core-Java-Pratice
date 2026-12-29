@@ -1,12 +1,24 @@
-package Polymorphism;
+package VehicelMAnagementSystem;
 
-public class Car implements Vehicle{
-    public int noOFDoors(){
-        return 5;
+public class Car extends Vehicle {
+
+    private int noOfDoors;
+    private String fuelType;
+
+    public Car(String brand, String model, int speed, int noOfDoors, String fuelType) {
+        super(brand, model, speed);
+        this.noOfDoors = noOfDoors;
+        this.fuelType = fuelType;
     }
-
     @Override
-    public void start() {
-        System.out.println("Car is starting..");
+    public void displayDetails() {
+        super.displayDetails();
+
+        System.out.println("Number of Doors: " + noOfDoors);
+        System.out.println("Fuel Type: " + fuelType);
     }
+
+
 }
+
+
