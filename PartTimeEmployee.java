@@ -1,24 +1,25 @@
-package EmployeeManagementSystem;
+package EmployeePayroll;
 
 public class PartTimeEmployee extends Employee{
-  private int hoursWork;
-  private double hourlyRate;
+    private int hoursWorked;
+    private double hourlyRate;
 
-
-    public PartTimeEmployee(String employeeName, int employeeId, double basicSalary, int hoursWork, double hourlyRate) {
+    public PartTimeEmployee(String employeeName, int employeeId, double basicSalary, int hoursWorked, double hourlyRate) {
         super(employeeName, employeeId, basicSalary);
-        this.hoursWork = hoursWork;
+        this.hoursWorked = hoursWorked;
         this.hourlyRate = hourlyRate;
     }
-public double calculateTotalSalary(){
-        return getBasicSalary() +(hoursWork*hourlyRate);
+
+    @Override
+    public double calculateSalary() {
+        return getBasicSalary() +(hoursWorked*hourlyRate);
+    }
+
+    @Override
+    public void displayDetails() {
+        super.displayDetails();
+        System.out.println("Hours Worked : " + hoursWorked);
+        System.out.println("Hourly Rate : " + hourlyRate);
+        System.out.println("Total Salary : " + calculateSalary());
+    }
 }
-    public void dispalyDetails(){
-        System.out.println("Employee Name :" + getEmployeeName());
-        System.out.println("Employee ID :" + getEmployeeId());
-    }
-
-
-    }
-
-

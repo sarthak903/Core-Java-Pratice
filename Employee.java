@@ -1,6 +1,6 @@
-package EmployeeManagementSystem;
+package EmployeePayroll;
 
-public class Employee {
+public abstract class Employee {
     private String employeeName;
     private int employeeId;
     private double basicSalary;
@@ -9,24 +9,23 @@ public class Employee {
         this.employeeName = employeeName;
         this.employeeId = employeeId;
         this.basicSalary = basicSalary;
-
-
-    }
-    public void displayDetails(){
-        System.out.println("Employee Name :" + employeeName);
-        System.out.println("Employee ID : " + employeeId);
-        System.out.println("Salary :" + basicSalary);
     }
 
-    public double getBasicSalary() {
-        return basicSalary;
-    }
-
-    public String getEmployeeName() {
+    public String getEmployee() {
         return employeeName;
     }
 
     public int getEmployeeId() {
         return employeeId;
     }
+
+    public double getBasicSalary() {
+        return basicSalary;
+    }
+    public abstract double calculateSalary();
+public void displayDetails(){
+    System.out.println("Name of Employee : " + employeeName);
+    System.out.println("Employee ID : " + employeeId);
+    System.out.println("Salary of Employee : " + basicSalary);
+}
 }
